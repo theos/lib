@@ -13,7 +13,7 @@
 ///
 /// ### Specifier Parameters
 /// All parameters specific to
-/// [PSSliderCell](http://iphonedevwiki.net/index.php/Preferences_specifier_plist#PSSliderCell)
+/// [PSSliderCell](https://theapplewiki.com/wiki/Dev:Preferences_specifier_plist#PSSliderCell)
 /// are applicable here. There are no custom parameters.
 ///
 /// ### Example Usage

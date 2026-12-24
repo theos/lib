@@ -103,7 +103,7 @@ typedef void (^HBPreferencesValueChangeCallback)(NSString *key, id<NSCopying> _N
 ///
 /// There is currently no way to avoid this restriction while still using HBPreferences. If you need
 /// access to Apple preferences, design your code to not need to do this from within the sandbox.
-/// This could be done [using IPC](http://iphonedevwiki.net/index.php/IPC) from an unsandboxed
+/// This could be done [using IPC](https://theapplewiki.com/wiki/Dev:IPC) from an unsandboxed
 /// process such as SpringBoard. Avoid sending sensitive information via IPC to sandboxed apps, as
 /// they can still get access to data you send through various ways.
 
